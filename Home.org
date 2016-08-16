@@ -24,7 +24,7 @@
   - [[https://services.github.com/kit/downloads/ja/github-git-cheat-sheet.pdf][github-git-cheat-sheet-V1.1.1-ja.2 copy - github-git-cheat-sheet.pdf]]
 - チーム編成
   - 前日の「アジャイル研修（永瀬先生講師）」で決めたチームで実施します
-  - _チームごとに着席_ しておいてください
+  - チームごとに着席しておいてください
 - 資料と違う内容
   - Gitの初期設定とGitHubに対するSSHの設定はスクリプトで行います
   - GitHubのアカウントがなければ作成しておいてください
