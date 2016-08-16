@@ -25,8 +25,8 @@
   - GitHubのアカウントがなければ作成しておいてください
   - 仮想環境を立ち上げ，端末で次のコマンドを実行してください
     - GitHubのユーザ名とパスワードなどか聞かれますので入力してEnter
-      - 変更ない場合はそのままEnter
-      - pass phraseは入力しないでEnterしてください
+    - GitHubで設定した名前やemailが表示されるので，変更ない場合はそのままEnter
+    - pass phraseは入力しないでEnterしてください
 
 #+BEGIN_SRC bash
 github-connect.sh
