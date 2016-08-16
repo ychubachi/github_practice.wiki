@@ -17,7 +17,7 @@
   - 全体での休憩はとらないで授業をするので，休憩は演習の時間に各自でとってください
 - 場所
   - 3A棟202 （https://goo.gl/2348Yk）
-- 配布物
+- 受講者への事前の連絡事項
   - [[https://github.com/ychubachi/github_practice][ychubachi/github_practice: Git/GitHub入門]] のURL
 - 印刷物
   - ハンドアウト（個人とチーム）
