@@ -37,6 +37,9 @@
 github-connect.sh
 #+END_SRC
 
+- TAの皆さんへ
+  - 演習での起こったトラブルやその解消法など，授業中に気づいたことがあれば [[https://github.com/ychubachi/github_practice/issues][Issues · ychubachi/github_practice]] に登録していただければ嬉しいです
+
 - 注意事項
   - WindowsのGitBashを利用する場合，漢字コードに注意してください
 - 成果物の提出先
