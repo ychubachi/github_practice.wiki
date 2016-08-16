@@ -50,6 +50,8 @@ github-connect.sh
 
 - 注意事項
   - WindowsのGitBashを利用する場合，漢字コードに注意してください
-- 成果物の提出先
-  - Googleフォームで提出してください
-    TODO
+- 課題の提出先
+  - チーム開発演習が始まりリポジトリができたら，チームの代表者はGitHubのURL（ブラウザで開けるもの）を提出してください
+    - [[https://goo.gl/forms/QobAp01gQuNXCKzI2][
+  - 成績評価の対象となる課題の提出先
+    - TODO
