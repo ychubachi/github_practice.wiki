@@ -54,4 +54,4 @@ github-connect.sh
   - チーム開発演習が始まりリポジトリができたら，チームの代表者はGitHubのURL（ブラウザで開けるもの）を提出してください
     - [[https://goo.gl/forms/QobAp01gQuNXCKzI2][チーム演習のURL]]
   - 成績評価の対象となる課題の提出先
-    - TODO
+    - この授業では成績の評価は行いません
