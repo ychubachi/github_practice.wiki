@@ -21,7 +21,10 @@
   - [[https://github.com/ychubachi/github_practice][ychubachi/github_practice: Git/GitHub入門]] のURL
 - 印刷物
   - ハンドアウト（個人とチーム）
-  - [[https://services.github.com/kit/downloads/ja/github-git-cheat-sheet.pdf][github-git-cheat-sheet-V1.1.1-ja.2 copy - github-git-cheat-sheet.pdf]]
+    - [[https://github.com/ychubachi/github_practice/raw/master/github_practice-person_handout.pdf][個人演習]]
+    - [[https://github.com/ychubachi/github_practice/raw/master/github_practice-team_handout.pdf][チーム演習]]
+  - Gitチートシート
+    - [[https://services.github.com/kit/downloads/ja/github-git-cheat-sheet.pdf][github-git-cheat-sheet-V1.1.1-ja.2 copy - github-git-cheat-sheet.pdf]]
 - チーム編成
   - 前日の「アジャイル研修（永瀬先生講師）」で決めたチームで実施します
   - チームごとに着席しておいてください
