@@ -23,11 +23,9 @@
 - 資料と違う内容
   - Gitの初期設定とGitHubに対するSSHの設定はスクリプトで行います
   - 仮想環境を立ち上げ，端末で次のコマンドを実行してください
-
 #+BEGIN_SRC bash
 github-connect.sh
 #+END_SRC
-
   - GitHubのIDや名前が聞かれますので入力すること
   - pass phraseは入力しないでEnterしてください
 
