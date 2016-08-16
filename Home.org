@@ -17,6 +17,11 @@
   - 全体での休憩はとらないで授業をするので，休憩は演習の時間に各自でとってください
 - 場所
   - 3A棟202 （https://goo.gl/2348Yk）
+- 配布物
+  - [[https://github.com/ychubachi/github_practice][ychubachi/github_practice: Git/GitHub入門]] のURL
+- 印刷物
+  - ハンドアウト（個人とチーム）
+  - [[https://services.github.com/kit/downloads/ja/github-git-cheat-sheet.pdf][github-git-cheat-sheet-V1.1.1-ja.2 copy - github-git-cheat-sheet.pdf]]
 - チーム編成
   - 前日の「アジャイル研修（永瀬先生講師）」で決めたチームで実施します
   - _チームごとに着席_ しておいてください
