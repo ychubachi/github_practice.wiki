@@ -56,3 +56,4 @@ github-connect.sh
   - 成績評価の対象となる課題の提出先
     - この授業では成績の評価は行いません
     - 授業の感想・ご意見・講師への励ましのメッセージなどございましたらメールにてお送りください
+    - この授業や資料に関する改善提案は [[https://github.com/ychubachi/github_practice/issues][Issues · ychubachi/github_practice]] にお送りください
