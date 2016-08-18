@@ -62,14 +62,14 @@ github-connect.sh
 
 - チーム演習
   1. [[https://github.com/rikuyanu/git_team]]
-  2. https://github.com/UsuiKakeru/team_project
-  3. https://github.com/kiwiyuki/team_project
-  4. https://github.com/ferretdayo/team_project
-  5. https://github.com/TetsuyaNegishi/webritai-git-tutorial
-  6. https://github.com/kn0412/team_project
-  7. https://github.com/enpitut2016/team_project
-  8. https://github.com/kunokuno/team_project
-  9. https://github.com/iiikkkiii/team_project
-  10. https://github.com/yuki1214/team_project
-  11. https://github.com/ibara1454/team_project
-  12. https://github.com/emoto-asahir/team_project
+  2. [[https://github.com/UsuiKakeru/team_project]]
+  3. [[https://github.com/kiwiyuki/team_project]]
+  4. [[https://github.com/ferretdayo/team_project]]
+  5. [[https://github.com/TetsuyaNegishi/webritai-git-tutorial]]
+  6. [[https://github.com/kn0412/team_project]]
+  7. [[https://github.com/enpitut2016/team_project]]
+  8. [[https://github.com/kunokuno/team_project]]
+  9. [[https://github.com/iiikkkiii/team_project]]
+  10. [[https://github.com/yuki1214/team_project]]
+  11. [[https://github.com/ibara1454/team_project]]
+  12. [[https://github.com/emoto-asahir/team_project]]
