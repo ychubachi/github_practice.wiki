@@ -59,3 +59,17 @@ github-connect.sh
     - この授業では成績の評価は行いません
     - 授業の感想・ご意見・講師への励ましのメッセージなどございましたらメールにてお送りください
     - この授業や資料に関する改善提案は [[https://github.com/ychubachi/github_practice/issues][Issues · ychubachi/github_practice]] にお送りください
+
+- チーム演習
+  1. https://github.com/rikuyanu/git_team
+  2. https://github.com/UsuiKakeru/team_project
+  3. https://github.com/kiwiyuki/team_project
+  4. https://github.com/ferretdayo/team_project
+  5. https://github.com/TetsuyaNegishi/webritai-git-tutorial
+  6. https://github.com/kn0412/team_project
+  7. https://github.com/enpitut2016/team_project
+  8. https://github.com/kunokuno/team_project
+  9. https://github.com/iiikkkiii/team_project
+  10. https://github.com/yuki1214/team_project
+  11. https://github.com/ibara1454/team_project
+  12. https://github.com/emoto-asahir/team_project
