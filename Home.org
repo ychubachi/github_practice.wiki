@@ -61,7 +61,7 @@ github-connect.sh
     - この授業や資料に関する改善提案は [[https://github.com/ychubachi/github_practice/issues][Issues · ychubachi/github_practice]] にお送りください
 
 - チーム演習
-  1. https://github.com/rikuyanu/git_team
+  1. [[https://github.com/rikuyanu/git_team]]
   2. https://github.com/UsuiKakeru/team_project
   3. https://github.com/kiwiyuki/team_project
   4. https://github.com/ferretdayo/team_project
